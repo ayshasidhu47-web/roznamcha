@@ -12,8 +12,8 @@ Entry 1 is required this week. Step 8 of the handout tells you what to do.
 
 ### Entry 1: two solutions, compared
 
-- **The prompt (or a summary of it):**
-- **What the AI produced:**
-- **What was wrong or missing, and how I found it:**
-- **What I changed:**
-- **One thing I learned:**
+- **The prompt (or a summary of it):** Give me two different solutions for the body of sortEntries, using only dart:core, and for each tell me how steps grow from 10 to 100 to 1,000 entries and whether it changes the list it was given.
+- **What the AI produced:** Solution 1: copy + built-in sort(), said to be O(n log n). Solution 2: copy + insertion sort by hand, said to be O(n squared).
+- **What was wrong or missing, and how I found it:** Nothing was wrong. I tested each one with `flutter test test/entry_queries_test.dart` — both passed +7, so both were right. I checked the steps claim: sort is O(n log n), a loop inside a loop is O(n squared), so the code matched what the AI said.
+- **What I changed:** I kept Solution 1 because it passes all seven tests, leaves the given list alone, and grows more slowly. I did not change its logic, I only put it under the TODO comment.
+- **One thing I learned:** `sort` changes the list it is called on, so you must sort a copy `[...entries]` if the original must stay as it is.
