@@ -49,7 +49,7 @@ There are 52 tests in nine files. On the untouched starter, 31 pass and 21 fail.
 
 ## My screenshot
 
-![The home screen with my entries on my phone](screenshot.png)
+![The home screen with my entries on my phone](screenshot-week5.png)
 
 Replace this picture with your own. Add one entry of your own in the app, take a screenshot of the home screen with that entry at the top of the list on your phone, name it `screenshot.png`, and put it in the top folder of this repository, next to this README.
 
