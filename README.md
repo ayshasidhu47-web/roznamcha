@@ -49,9 +49,10 @@ There are 23 tests in four files. On the untouched starter, 15 pass and 8 fail. 
 
 ## My screenshot
 
-![The home screen greeting me on my phone](screenshot.png)
+![Week 3 welcome screen](screenshot-week3.png)
+![Week 4 home screen greeting me on my phone](screenshot-week4.png)
 
-Replace this picture with your own. Take a screenshot of the home screen greeting you by your own name on your phone, name it `screenshot.png`, and put it in the top folder of this repository, next to this README.
+Replace this picture with your own. Take a screenshot of the home screen greeting you by your own name on your phone, name it `screenshot-week3.png`,`screenshot-week3.png` and put it in the top folder of this repository, next to this README.
 
 ## AI note
 
