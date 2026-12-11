@@ -48,6 +48,17 @@ class _AddEntryScreenState extends State<AddEntryScreen> {
     // two controllers, `DateTime.now()` as its date, and `_mood`. Hand it
     // back with `widget.onSave(...)`. Then close this screen with
     // `Navigator.pop(context)`.
+    if (!(_formKey.currentState?.validate() ?? false)) {
+      return;
+    }
+    final entry = Entry(
+      title: _titleController.text.trim(),
+      body: _bodyController.text.trim(),
+      date: DateTime.now(),
+      mood: _mood,
+    );
+    widget.onSave(entry);
+    Navigator.pop(context);
   }
 
   /// One mood the user can pick. The chip for the picked mood is filled.

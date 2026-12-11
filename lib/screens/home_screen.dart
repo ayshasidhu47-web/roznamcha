@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'entry_detail_screen.dart';
+import 'add_entry_screen.dart';
 import '../entry.dart';
 import '../entry_queries.dart';
 import '../sample_entries.dart';
@@ -37,6 +39,12 @@ class _HomeScreenState extends State<HomeScreen> {
     // `MaterialPageRoute<void>` whose `builder` returns
     // `EntryDetailScreen(entry: entry)`. `_openNameForm` in app_flow.dart
     // has the same shape. Import entry_detail_screen.dart.
+    Navigator.push(
+      context,
+      MaterialPageRoute<void>(
+        builder: (context) => EntryDetailScreen(entry: entry),
+      ),
+    );
   }
 
   /// Opens the add screen.
@@ -46,6 +54,18 @@ class _HomeScreenState extends State<HomeScreen> {
     // function that takes `(entry)` and adds it to `_entries` inside
     // `setState`, so the list builds again with the new entry in it. Import
     // add_entry_screen.dart.
+    Navigator.push(
+      context,
+      MaterialPageRoute<void>(
+        builder: (context) => AddEntryScreen(
+          onSave: (entry) {
+            setState(() {
+              _entries.add(entry);
+            });
+          },
+        ),
+      ),
+    );
   }
 
   /// Builds the part of the screen that shows the [visible] entries.
@@ -55,10 +75,13 @@ class _HomeScreenState extends State<HomeScreen> {
     // `padding: const EdgeInsets.only(bottom: 88)` (room for the + button),
     // and an `itemBuilder`: a function that takes `(context, index)` and
     // returns the EntryCard for `visible[index]`, built like the one below.
-    final entry = visible.first;
-    return Align(
-      alignment: Alignment.topCenter,
-      child: EntryCard(entry: entry, onTap: () => _openEntry(entry)),
+    return ListView.builder(
+      itemCount: visible.length,
+      padding: const EdgeInsets.only(bottom: 88),
+      itemBuilder: (context, index) {
+        final entry = visible[index];
+        return EntryCard(entry: entry, onTap: () => _openEntry(entry));
+      },
     );
   }
 
