@@ -38,7 +38,10 @@ Replace this picture with your own. Take a screenshot of the finished welcome sc
 
 ## AI note
 
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
+Today I worked on Roznamcha Welcome Screen:
+Used AI regarding Code instead of using handouts.
+TODO 3: Added `Roznamcha` + greeting text, centred & bold
+TODO 4: Added Features Row - Write, Mood, Private
 
 ## Next weeks
 
