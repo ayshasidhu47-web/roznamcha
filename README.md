@@ -47,9 +47,20 @@ flutter test
 
 There are 77 tests in thirteen files. On the untouched starter, 58 pass and 19 fail. The 58 that pass check given code, the screens of weeks 3, 4 and 5 among it. The failing tests are expected. No test uses the internet. GitHub Actions runs the same tests on every push, so it shows a red cross until you finish. TODO 2 adds a test of your own, so when all seven TODOs are done, the last line says `+78: All tests passed!`, or a higher number if you wrote more tests.
 
-## My screenshot
+## My screenshots
 
-![The home screen with the temperature on my phone](screenshot.png)
+### Week 3
+![Week 3: welcome screen](screenshot-week3.png)
+
+### Week 4
+![Week 4: name form and home screen](screenshot-week4.png)
+
+### Week 5
+![Week 5: entries, detail and add screens](screenshot-week5.png)
+
+### Week 6
+![Week 6: the weather line](screenshot-week6.png)
+
 
 Replace this picture with your own. Take a screenshot of the home screen on your phone while it shows the temperature, name it `screenshot.png`, and put it in the top folder of this repository, next to this README.
 
